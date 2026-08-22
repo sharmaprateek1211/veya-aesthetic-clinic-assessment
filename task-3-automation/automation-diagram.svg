@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1900" viewBox="0 0 1600 1900">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#332a24" flood-opacity="0.08"></feDropShadow>
+    </filter>
+
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#a99d94"></path>
+    </marker>
+
+    <style>
+      .title {
+        font-family: Georgia, serif;
+        font-size: 46px;
+        font-weight: 500;
+        fill: #292725;
+      }
+
+      .eyebrow {
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        fill: #987761;
+      }
+
+      .subtitle {
+        font-family: Arial, sans-serif;
+        font-size: 19px;
+        fill: #706a64;
+      }
+
+      .step {
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        fill: #987761;
+      }
+
+      .node-title {
+        font-family: Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #292725;
+      }
+
+      .node-text {
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        fill: #706a64;
+      }
+
+      .branch-title {
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+      }
+
+      .footer-title {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        fill: #292725;
+      }
+
+      .footer-text {
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        fill: #706a64;
+      }
+    </style>
+  </defs>
+
+
+  <!-- BACKGROUND -->
+  <rect width="1600" height="1900" fill="#f7f5f2"></rect>
+
+  <!-- MAIN CANVAS -->
+  <rect x="70" y="55" width="1460" height="1790" rx="30" fill="#ffffff" stroke="#e3ddd6" stroke-width="2"></rect>
+
+
+  <!-- HEADER -->
+  <text x="130" y="120" class="eyebrow">
+    VEYA AESTHETIC CLINIC
+  </text>
+
+  <text x="130" y="175" class="title">
+    Lead Follow-up Automation
+  </text>
+
+  <text x="130" y="215" class="subtitle">
+    A calm, low-pressure lead journey from Meta ad submission
+  </text>
+
+  <text x="130" y="243" class="subtitle">
+    to consultation booking, with automated follow-up and failure handling.
+  </text>
+
+
+  <!-- STEP 1 -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="285" width="650" height="130" rx="18" fill="#faf5ef" stroke="#b9a08f" stroke-width="2"></rect>
+  </g>
+
+  <text x="505" y="320" class="step">
+    STEP 01 · TRIGGER
+  </text>
+
+  <text x="505" y="355" class="node-title">
+    Meta Landing Page Form Submitted
+  </text>
+
+  <text x="505" y="382" class="node-text">
+    Visitor submits the Free Skin Confidence Consultation form
+  </text>
+
+  <text x="505" y="405" class="node-text">
+    with name, email, phone and preferred contact method.
+  </text>
+
+
+  <!-- ARROW 1 -->
+  <line x1="800" y1="416" x2="800" y2="470" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+
+  <!-- STEP 2 -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="480" width="650" height="130" rx="18" fill="#fffdfb" stroke="#ddd6ce" stroke-width="2"></rect>
+  </g>
+
+  <text x="505" y="515" class="step">
+    STEP 02 · CAPTURE
+  </text>
+
+  <text x="505" y="550" class="node-title">
+    Validate &amp; Capture Lead
+  </text>
+
+  <text x="505" y="577" class="node-text">
+    Validate required fields, prevent duplicates and create
+  </text>
+
+  <text x="505" y="600" class="node-text">
+    a unique lead record.
+  </text>
+
+
+  <!-- ARROW 2 -->
+  <line x1="800" y1="610" x2="800" y2="664" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+
+  <!-- STEP 3 -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="674" width="650" height="130" rx="18" fill="#fffdfb" stroke="#ddd6ce" stroke-width="2"></rect>
+  </g>
+
+  <text x="505" y="709" class="step">
+    STEP 03 · STORE
+  </text>
+
+  <text x="505" y="744" class="node-title">
+    Save Lead in CRM / Airtable
+  </text>
+
+  <text x="505" y="771" class="node-text">
+    Store contact details, source, campaign, submission time,
+  </text>
+
+  <text x="505" y="794" class="node-text">
+    consultation status and follow-up history.
+  </text>
+
+
+  <!-- ARROW 3 -->
+  <line x1="800" y1="804" x2="800" y2="858" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+
+  <!-- STEP 4 -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="868" width="650" height="130" rx="18" fill="#fffdfb" stroke="#ddd6ce" stroke-width="2"></rect>
+  </g>
+
+  <text x="505" y="903" class="step">
+    STEP 04 · TAG
+  </text>
+
+  <text x="505" y="938" class="node-title">
+    Tag Lead: Meta · Skin Consultation
+  </text>
+
+  <text x="505" y="965" class="node-text">
+    Automatically classify the lead for campaign tracking
+  </text>
+
+  <text x="505" y="988" class="node-text">
+    and prioritisation of consultation requests.
+  </text>
+
+
+  <!-- ARROW 4 -->
+  <line x1="800" y1="998" x2="800" y2="1052" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+
+  <!-- STEP 5 -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="1062" width="650" height="130" rx="18" fill="#fffdfb" stroke="#ddd6ce" stroke-width="2"></rect>
+  </g>
+
+  <text x="505" y="1097" class="step">
+    STEP 05 · INTERNAL ALERT
+  </text>
+
+  <text x="505" y="1132" class="node-title">
+    Notify Clinic Team
+  </text>
+
+  <text x="505" y="1159" class="node-text">
+    Send an internal Slack, email or WhatsApp alert with
+  </text>
+
+  <text x="505" y="1182" class="node-text">
+    lead details and a direct CRM record link.
+  </text>
+
+
+  <!-- ARROW 5 -->
+  <line x1="800" y1="1192" x2="800" y2="1246" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+
+  <!-- STEP 6 -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="1256" width="650" height="130" rx="18" fill="#fffdfb" stroke="#ddd6ce" stroke-width="2"></rect>
+  </g>
+
+  <text x="505" y="1291" class="step">
+    STEP 06 · INSTANT FOLLOW-UP
+  </text>
+
+  <text x="505" y="1326" class="node-title">
+    Send Confirmation Message
+  </text>
+
+  <text x="505" y="1353" class="node-text">
+    Send a warm confirmation email or WhatsApp message
+  </text>
+
+  <text x="505" y="1376" class="node-text">
+    confirming that the consultation request was received.
+  </text>
+
+
+  <!-- ARROW 6 -->
+  <line x1="800" y1="1386" x2="800" y2="1440" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+
+  <!-- DECISION -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="1450" width="650" height="130" rx="18" fill="#f8f5f1" stroke="#cfc5bb" stroke-width="2"></rect>
+  </g>
+
+  <text x="505" y="1485" class="step">
+    STEP 07 · DECISION
+  </text>
+
+  <text x="505" y="1520" class="node-title">
+    Has the Lead Booked a Consultation?
+  </text>
+
+  <text x="505" y="1547" class="node-text">
+    Check the booking system before sending additional
+  </text>
+
+  <text x="505" y="1570" class="node-text">
+    follow-ups.
+  </text>
+
+
+  <!-- BRANCH CONNECTOR -->
+  <line x1="800" y1="1580" x2="800" y2="1620" stroke="#a99d94" stroke-width="3"></line>
+
+  <line x1="800" y1="1620" x2="460" y2="1620" stroke="#a99d94" stroke-width="3"></line>
+
+  <line x1="800" y1="1620" x2="1140" y2="1620" stroke="#a99d94" stroke-width="3"></line>
+
+  <line x1="460" y1="1620" x2="460" y2="1650" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+  <line x1="1140" y1="1620" x2="1140" y2="1650" stroke="#a99d94" stroke-width="3" marker-end="url(#arrow)"></line>
+
+
+  <!-- YES BRANCH -->
+  <text x="460" y="1645" text-anchor="middle" class="branch-title" fill="#668061">
+    YES · BOOKED
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="280" y="1670" width="360" height="105" rx="16" fill="#f6faf5" stroke="#b8c7b5" stroke-width="2"></rect>
+  </g>
+
+  <text x="310" y="1705" class="node-title" font-size="17">
+    Mark Lead as Booked
+  </text>
+
+  <text x="310" y="1732" class="node-text">
+    Update CRM status and stop
+  </text>
+
+  <text x="310" y="1755" class="node-text">
+    the nurture sequence.
+  </text>
+
+
+  <!-- NO BRANCH -->
+  <text x="1140" y="1645" text-anchor="middle" class="branch-title" fill="#987761">
+    NO · NOT YET BOOKED
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="960" y="1670" width="360" height="105" rx="16" fill="#fffdfb" stroke="#ddd6ce" stroke-width="2"></rect>
+  </g>
+
+  <text x="990" y="1705" class="node-title" font-size="17">
+    Gentle Follow-up
+  </text>
+
+  <text x="990" y="1732" class="node-text">
+    Send a helpful reminder with
+  </text>
+
+  <text x="990" y="1755" class="node-text">
+    the consultation booking link.
+  </text>
+
+
+  <!-- ERROR HANDLING BAR -->
+  <g filter="url(#shadow)">
+    <rect x="130" y="1810" width="1340" height="110" rx="18" fill="#fbf5f3" stroke="#d0b3a9" stroke-width="2"></rect>
+  </g>
+
+  <text x="165" y="1845" class="step">
+    FAILURE HANDLING · ALWAYS ON
+  </text>
+
+  <text x="165" y="1875" class="node-title" font-size="18">
+    Automation Error → Log → Retry → Human Alert
+  </text>
+
+  <text x="165" y="1902" class="node-text">
+    Failed integrations are logged and retried; unresolved failures alert the clinic team.
+  </text>
+
+</svg>
